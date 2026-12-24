@@ -85,6 +85,9 @@ For shell use without an MCP client, use [traktor-nml](https://github.com/alchim
 
 ## Development
 
+Coding agents: see [AGENTS.md](AGENTS.md). The reconciliation library is
+[traktor-nml](https://github.com/alchimestre/traktor-nml).
+
 1. Install the project and development dependencies:
 
    ```sh
